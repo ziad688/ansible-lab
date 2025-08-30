@@ -1,0 +1,6 @@
+---
+- name: ubdate webserver configration and restart service
+  hosts: all
+  become: true
+  roles:
+    - myrole

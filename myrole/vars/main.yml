@@ -1,0 +1,6 @@
+---
+# vars file for myrole
+
+app_name: "myapp"
+
+port: "8080"

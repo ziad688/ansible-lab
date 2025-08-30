@@ -1,0 +1,5 @@
+---
+# handlers file for myrole
+- name: debug app status
+  debug:
+    msg: "App {{ app_name }} is running on port {{ port }}"
